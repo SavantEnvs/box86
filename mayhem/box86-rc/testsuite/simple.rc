@@ -1,0 +1,6 @@
+[*]
+BOX86_LOG=1
+BOX86_DYNAREC=0
+[test01]
+BOX86_LD_LIBRARY_PATH=/tmp:/usr/lib
+BOX86_EMULATED_LIBS=libfoo.so.1

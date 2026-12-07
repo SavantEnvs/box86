@@ -1,0 +1,8 @@
+project: savantenvs/box86
+target: box86-elf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/box86-elf/testsuite
+cmds:
+  - cmd: /mayhem/box86_fuzz elf @@
+    timeout: 10
